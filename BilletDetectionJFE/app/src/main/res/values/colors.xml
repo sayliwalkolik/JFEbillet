@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_dark">#1a1f26</color>
+    <color name="primary_orange">#FF6B35</color>
+    <color name="primary_orange_dark">#E85A28</color>
+    <color name="black">#000000</color>
+    <color name="error_red">#FF0000</color>
+    <!-- Background Colors -->
+    <color name="background_dark">#0F1419</color>
+    <color name="background_card">#252C35</color>
+    <color name="input_background">#1a1f26</color>  <!-- NEW: For input fields -->
+    <color name="login_icon_bg">#1E3A5F</color>      <!-- NEW: For login icon card -->
+
+    <!-- Text Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#B8BDC3</color>
+    <color name="text_tertiary">#6C757D</color>
+    <color name="text_hint">#6C757D</color>          <!-- NEW: For input hints -->
+
+    <!-- Accent Colors -->
+    <color name="warning_orange">#FFA500</color>
+    <color name="border_color">#3a4149</color>       <!-- NEW: For borders (optional, for future use) -->
+
+    <!-- ADDED: Additional colors that might be needed -->
+    <color name="primaryLight">#FFA270</color> <!-- Lighter shade of primary orange -->
+    <color name="textPrimary">#FFFFFF</color>  <!-- For primary text -->
+    <color name="surface">#252C35</color>     <!-- For surfaces/cards -->
+    <color name="background">#0F1419</color>  <!-- For main background -->
+    <color name="error">#FF0000</color>       <!-- For error states -->
+
+
+    <color name="primary">#FF5722</color>
+    <color name="success_green">#4CAF50</color>
+</resources>

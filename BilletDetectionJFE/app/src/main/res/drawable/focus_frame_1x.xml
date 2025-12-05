@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Border -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="3dp"
+                android:color="@color/primary_orange"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+    
+    <!-- Corner decorations -->
+    <item
+        android:top="0dp"
+        android:left="0dp"
+        android:width="30dp"
+        android:height="30dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="4dp"
+                android:color="@color/primary_orange"/>
+            <corners android:topLeftRadius="20dp"/>
+        </shape>
+    </item>
+    
+    <item
+        android:top="0dp"
+        android:right="0dp"
+        android:width="30dp"
+        android:height="30dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="4dp"
+                android:color="@color/primary_orange"/>
+            <corners android:topRightRadius="20dp"/>
+        </shape>
+    </item>
+</layer-list>

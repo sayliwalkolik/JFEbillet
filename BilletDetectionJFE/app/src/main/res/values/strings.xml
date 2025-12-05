@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neilsoft\'s Billet Detection App</string>
+
+    <!-- Login Screen -->
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="role">Role</string>
+    <string name="server_url">Server URL</string>
+
+    <!-- Camera Screen -->
+    <string name="capture">Capture</string>
+    <string name="next">Next</string>
+    <string name="confirm">Confirm</string>
+    <string name="logout">Logout</string>
+
+    <!-- Messages -->
+    <string name="please_wait">Please wait...</string>
+    <string name="capturing">Capturing image...</string>
+    <string name="uploading">Uploading...</string>
+</resources>
